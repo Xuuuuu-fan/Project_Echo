@@ -1,0 +1,22 @@
+[
+    {
+        "sender": "user",
+        "content": "你好",
+        "type": "text"
+    },
+    {
+        "sender": "grandpa",
+        "content": "哎，乖孙回来啦？",
+        "type": "text"
+    },
+    {
+        "sender": "user",
+        "content": "吃饭了吗",
+        "type": "text"
+    },
+    {
+        "sender": "grandpa",
+        "content": "吃过啦，今晚包了饺子。",
+        "type": "text"
+    }
+]
